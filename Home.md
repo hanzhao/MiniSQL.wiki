@@ -1,3 +1,3 @@
 Welcome to the MiniSQL wiki!
 
-[文件储存结构](/magicae/MiniSQL/wiki/文件存储结构)
+查看[文件储存结构](/magicae/MiniSQL/wiki/文件存储结构)
